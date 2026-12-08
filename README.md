@@ -4,7 +4,7 @@
 
 Final-year integrated MEng/MSc Computer Science at the University of Leeds. Focused on computer vision pipelines and low-level systems programming.
 
-### Stack
+### Tools
 - **Systems & Languages:** C, C++, Python, RISC-V, POSIX / XV6, Bash, SQL
 - **Vision & ML:** PyTorch, OpenCV, Stable Diffusion, ControlNet, YOLOv8
 - **Tools:** Docker, Jenkins, Git, Linux, GDB
